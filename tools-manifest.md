@@ -12,3 +12,4 @@
 | [google/agentmesh](https://github.com/google/agentmesh) | Network / CLI | Mạng riêng (mesh) kết nối các AI agent | `curl -sL https://google.github.io/agentmesh/install.sh \| bash` (hoặc `brew install agentmesh`) |
 | [google/langextract](https://github.com/google/langextract) | Library | Trích xuất dữ liệu có cấu trúc từ văn bản kèm source grounding bằng LLM | `pip install langextract` |
 | [google/mantis](https://github.com/google/mantis) | Toolkit / Agent | Tự động tìm, tái hiện và vá lỗ hổng bảo mật (chỉ chạy trong sandbox cách ly) | `git clone https://github.com/google/mantis` (Linux/WSL2/macOS, Python venv + LLM credentials) |
+| [janhq/jan](https://github.com/janhq/jan) | Desktop App | Trợ lý AI mã nguồn mở chạy LLM 100% offline trên máy (thay thế ChatGPT, hỗ trợ OpenAI-compatible local server) | Tải bản cài Windows / macOS / Linux tại [Releases](https://github.com/janhq/jan/releases/latest) hoặc [jan.ai](https://jan.ai) |
